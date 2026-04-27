@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "name": "Serveur RDI",
+  "city": "Roubaix",
+  "lat": 50.69,
+  "lon": 3.17,
+  "endpoint": "51.75.246.170:51820",
+  "pubkey": "re5/kP2bmJvU+3s4m2Lpci6m3fpIynNWQ9xIyZaafHs="
+}
